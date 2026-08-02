@@ -1,33 +1,33 @@
 /* ════════════════════════════════════════════════
-   DARK DASHBOARD — Hassen M'hammedi Bouzina
-   Inspired by modern app dashboard aesthetics
+   WARM PALETTE — Hassen M'hammedi Bouzina
+   Soft warm tones for a welcoming look
    ════════════════════════════════════════════════ */
 
 :root {
   /* Backgrounds */
-  --bg:        #161616;
-  --bg-2:      #1d1d1d;
-  --bg-card:   #242424;
+  --bg:        #faf6f0;
+  --bg-2:      #f3ece2;
+  --bg-card:   #ffffff;
 
   /* Surfaces */
   --white:     #ffffff;
 
   /* Accents */
-  --olive:     #c9cc6c;
-  --olive-dk:  #a8ab52;
-  --olive-bg:  rgba(201,204,108,0.1);
-  --olive-bdr: rgba(201,204,108,0.22);
-  --orange:    #f97316;
+  --olive:     #b5943a;
+  --olive-dk:  #9a7d2e;
+  --olive-bg:  rgba(181,148,58,0.1);
+  --olive-bdr: rgba(181,148,58,0.28);
+  --orange:    #d97706;
 
   /* Text */
-  --t-1:       #ffffff;
-  --t-2:       rgba(255,255,255,0.6);
-  --t-3:       rgba(255,255,255,0.35);
+  --t-1:       #1c1410;
+  --t-2:       rgba(28,20,16,0.6);
+  --t-3:       rgba(28,20,16,0.38);
   --t-dark:    #111111;
-  --t-gray:    #6b7280;
+  --t-gray:    #7c6c58;
 
   /* Borders */
-  --bdr:       rgba(255,255,255,0.07);
+  --bdr:       rgba(28,20,16,0.09);
   --bdr-light: #e5e7eb;
 
   /* Radii */
@@ -93,7 +93,7 @@ img { display: block; max-width: 100%; }
   z-index: 1000;
   display: flex;
   align-items: center;
-  background: rgba(22,22,22,0.82);
+  background: rgba(250,246,240,0.88);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border-bottom: 1px solid transparent;
@@ -101,7 +101,7 @@ img { display: block; max-width: 100%; }
 }
 .navbar.scrolled {
   border-color: var(--bdr);
-  box-shadow: 0 4px 28px rgba(0,0,0,0.4);
+  box-shadow: 0 4px 28px rgba(120,80,20,0.1);
 }
 .nav-container {
   width: 100%; max-width: 1200px;
@@ -165,7 +165,7 @@ img { display: block; max-width: 100%; }
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background: #111;
+  background: #3b2a1a;
   min-height: 560px;
 }
 
@@ -179,8 +179,8 @@ img { display: block; max-width: 100%; }
 .hero-photo-gradient {
   position: absolute; inset: 0;
   background:
-    linear-gradient(to right, rgba(8,8,8,0.96) 0%, rgba(8,8,8,0.72) 42%, rgba(8,8,8,0.1) 100%),
-    linear-gradient(to top,   rgba(8,8,8,0.92) 0%, transparent 40%);
+    linear-gradient(to right, rgba(30,18,8,0.95) 0%, rgba(30,18,8,0.7) 42%, rgba(30,18,8,0.1) 100%),
+    linear-gradient(to top,   rgba(30,18,8,0.90) 0%, transparent 40%);
 }
 
 .hero-card-content {
