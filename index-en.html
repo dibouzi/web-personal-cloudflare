@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hassen M'hammedi Bouzina — Customer Service & Administrative Management professional with 18+ years of experience in Barcelona. Currently expanding into Full Stack Web Development and Artificial Intelligence." />
+  <meta name="keywords" content="customer service, administrative management, international trade, multilingual, Barcelona, full stack developer, artificial intelligence, HTML, CSS, JavaScript, React" />
+  <meta name="author" content="Hassen M'hammedi Bouzina" />
+  <title>Hassen M'hammedi Bouzina | Customer Service & Web Development Professional</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero" aria-label="Home">
+        <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="8" fill="#c9cc6c"/>
+          <path d="M22 12C17.5817 12 14 15.5817 14 20C14 24.4183 17.5817 28 22 28C23.6 28 25.08 27.53 26.33 26.72C24.36 26.03 22.94 24.18 22.94 22C22.94 19.82 24.36 17.97 26.33 17.28C25.08 16.47 23.6 16 22 16" fill="#111"/>
+          <polygon points="27,17 28.2,19.5 31,19.9 29,21.8 29.5,24.5 27,23.2 24.5,24.5 25,21.8 23,19.9 25.8,19.5" fill="#111"/>
+        </svg>
+        <span>HMB</span>
+      </a>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#hero"       class="nav-link" id="nav-home">Home</a></li>
+        <li><a href="#about"      class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#services"   class="nav-link" id="nav-services">Services</a></li>
+        <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+        <li><a href="#education"  class="nav-link" id="nav-education">Education</a></li>
+        <li><a href="#contact"    class="nav-link nav-cta" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO BENTO ─── -->
+  <section class="hero" id="hero" aria-label="Introduction">
+    <div class="bento-hero">
+
+      <!-- Main photo card -->
+      <article class="hero-card" id="hero-main-card">
+        <div class="hero-photo-wrap">
+          <img src="foto-perfil.png" alt="Hassen M'hammedi Bouzina" class="hero-photo" />
+          <div class="hero-photo-gradient" aria-hidden="true"></div>
+        </div>
+        <div class="hero-card-content">
+          <div class="hero-card-top">
+            <span class="hero-brand">HMB</span>
+            <span class="hero-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Barcelona, Spain</span>
+          </div>
+          <div class="hero-card-name">
+            <h1>Hassen<span class="name-accent">.M.B</span></h1>
+            <p class="hero-subtitle">Administrative Management · Customer Service · Web Development & AI</p>
+          </div>
+        </div>
+        <div class="hero-stats-bar">
+          <div class="h-stat" id="hstat-1"><span class="h-stat-num">18+</span><span class="h-stat-lbl">Yrs exp.</span></div>
+          <div class="h-stat-divider" aria-hidden="true"></div>
+          <div class="h-stat" id="hstat-2"><span class="h-stat-num">5</span><span class="h-stat-lbl">Languages</span></div>
+          <div class="h-stat-divider" aria-hidden="true"></div>
+          <div class="h-stat" id="hstat-3"><span class="h-stat-num">8+</span><span class="h-stat-lbl">Companies</span></div>
+          <a href="#contact" class="play-contact-btn" id="btn-hero-contact">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Get in touch
+          </a>
+        </div>
+      </article>
+
+      <!-- Right sidebar -->
+      <div class="hero-sidebar">
+
+        <!-- Availability card -->
+        <div class="scard scard-olive" id="scard-avail">
+          <div class="scard-dot-row">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="scard-dot-text">Available now</span>
+          </div>
+          <p class="scard-title">Open to new<br>opportunities</p>
+          <p class="scard-sub">Spain &amp; abroad</p>
+          <a href="#contact" class="scard-btn-dark" id="btn-avail-contact">
+            Hire me <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- Specialties card -->
+        <div class="scard scard-white" id="scard-skills">
+          <p class="scard-label">Specialties</p>
+          <ul class="scard-skill-list" role="list">
+            <li id="sk-1"><i class="fa-solid fa-plane-departure" aria-hidden="true"></i><span>Aviation &amp; Ground</span></li>
+            <li id="sk-2"><i class="fa-solid fa-headset" aria-hidden="true"></i><span>Customer Service</span></li>
+            <li id="sk-3"><i class="fa-solid fa-car-side" aria-hidden="true"></i><span>Car Rental</span></li>
+            <li id="sk-4"><i class="fa-solid fa-globe" aria-hidden="true"></i><span>International Trade</span></li>
+            <li id="sk-5"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i><span>Full Stack Master &amp; AI</span></li>
+          </ul>
+        </div>
+
+        <!-- Quick contact card -->
+        <div class="scard scard-dark" id="scard-social">
+          <p class="scard-label light">Quick contact</p>
+          <div class="scard-social-links" role="list">
+            <a href="mailto:mhammedibouzina72@gmail.com" class="sc-link email" id="sc-email" role="listitem"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
+            <a href="https://www.linkedin.com/in/hassen-mb35aa354" target="_blank" rel="noopener noreferrer" class="sc-link linkedin" id="sc-linkedin" role="listitem"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+            <a href="https://wa.me/447575072644" target="_blank" rel="noopener noreferrer" class="sc-link whatsapp" id="sc-wa" role="listitem"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">About me</p>
+        <h2 id="about-title">Who I am &amp; what defines me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text-card">
+          <p>Over the past <strong>18 years</strong> I have worked in the customer service sector as a sales administrator — first for over <strong>13 years</strong> in ground handling services for international airlines, then in vehicle rental companies and international trade.</p>
+          <p>I consider myself a person with strong analytical skills, highly organised and a true team player. I thrive in <strong>multidisciplinary and international environments</strong>.</p>
+          <p>I am currently expanding my professional profile by pursuing a <strong>Master's in Full Stack Web Development and Artificial Intelligence</strong>, bridging the tech world with my solid background in customer service and business management.</p>
+          <div class="skills-grid" aria-label="Skills">
+            <div class="skill-chip" id="skill-1"><i class="fa-solid fa-headset"></i> Customer Service</div>
+            <div class="skill-chip" id="skill-2"><i class="fa-solid fa-plane-departure"></i> Ground Handling</div>
+            <div class="skill-chip" id="skill-3"><i class="fa-solid fa-file-contract"></i> Administrative Management</div>
+            <div class="skill-chip" id="skill-4"><i class="fa-solid fa-ship"></i> International Trade</div>
+            <div class="skill-chip" id="skill-5"><i class="fa-solid fa-car"></i> Car Rental</div>
+            <div class="skill-chip" id="skill-6"><i class="fa-brands fa-microsoft"></i> Microsoft Office</div>
+            <div class="skill-chip" id="skill-7"><i class="fa-brands fa-html5"></i> HTML &amp; CSS</div>
+            <div class="skill-chip" id="skill-8"><i class="fa-brands fa-js"></i> JavaScript</div>
+            <div class="skill-chip" id="skill-9"><i class="fa-brands fa-react"></i> React</div>
+            <div class="skill-chip" id="skill-10"><i class="fa-solid fa-robot"></i> Generative AI</div>
+            <div class="skill-chip" id="skill-11"><i class="fa-brands fa-docker"></i> Docker</div>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card" id="stat-1"><span class="stat-number">18+</span><span class="stat-label">Years of experience</span></div>
+          <div class="stat-card" id="stat-2"><span class="stat-number">5</span><span class="stat-label">Languages spoken</span></div>
+          <div class="stat-card" id="stat-3"><span class="stat-number">8+</span><span class="stat-label">Companies worked at</span></div>
+          <div class="stat-card" id="stat-4"><span class="stat-number">3</span><span class="stat-label">Professional sectors</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SERVICES ─── -->
+  <section class="section services" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What I offer</p>
+        <h2 id="services-title">Areas of Expertise</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card" id="service-aviation" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-plane-circle-check"></i></div>
+          <h3>Aviation</h3>
+          <p>Check-in, boarding and emigration. Systems: Amadeus, Open Sky, Gaetan, KrisCheck.</p>
+          <ul class="service-tags"><li>Check-in</li><li>Boarding</li><li>Amadeus</li></ul>
+        </article>
+        <article class="service-card featured" id="service-customer" tabindex="0">
+          <div class="featured-badge">Featured</div>
+          <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-handshake"></i></div>
+          <h3>Customer Service</h3>
+          <p>Incident management, multichannel support and brand representation to the highest standards.</p>
+          <ul class="service-tags"><li>Multichannel</li><li>Incidents</li><li>5 languages</li></ul>
+        </article>
+        <article class="service-card" id="service-admin" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-folder-open"></i></div>
+          <h3>Administrative Management</h3>
+          <p>Rental contracts, reservations, cargo traffic management, import and export.</p>
+          <ul class="service-tags"><li>Contracts</li><li>Import/Export</li><li>Office</li></ul>
+        </article>
+        <article class="service-card" id="service-intl" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></div>
+          <h3>International Trade</h3>
+          <p>Cargo traffic control, incident handling and relationship with international suppliers.</p>
+          <ul class="service-tags"><li>Logistics</li><li>Export</li><li>Traffic</li></ul>
+        </article>
+        <article class="service-card" id="service-rental" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-car-side"></i></div>
+          <h3>Car Rental &amp; Reception</h3>
+          <p>Long-term bookings, vehicle delivery/collection and front desk customer care.</p>
+          <ul class="service-tags"><li>Bookings</li><li>Front Desk</li><li>Fleet</li></ul>
+        </article>
+        <article class="service-card" id="service-vip" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></div>
+          <h3>VIP Service &amp; Tourism</h3>
+          <p>Professional chauffeur and tour guide in Barcelona. Airport and port transfers.</p>
+          <ul class="service-tags"><li>VIP</li><li>Tourism</li><li>Protocol</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section class="section experience" id="experience" aria-labelledby="exp-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Professional journey</p>
+        <h2 id="exp-title">Work Experience</h2>
+      </div>
+      <div class="timeline" role="list">
+        <div class="timeline-item" id="exp-quadis" role="listitem"><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-content"><span class="timeline-date">2023 – 2025</span><h3>QUADIS Autolica</h3><p class="timeline-role">Front Desk Receptionist &amp; Car Rental Administrator</p><p>Visitor reception, reservation management and long-term vehicle rental contracts.</p></div></div>
+        <div class="timeline-item" id="exp-volum" role="listitem"><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-content"><span class="timeline-date">2022</span><h3>Volum Logistics S.L.</h3><p class="timeline-role">International Trade Administrator</p><p>Cargo traffic control, incident management, import and export operations.</p></div></div>
+        <div class="timeline-item" id="exp-ihandling" role="listitem"><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-content"><span class="timeline-date">2021 – 2022</span><h3>iHandling Aviation Airlines Airports SL</h3><p class="timeline-role">Customer Service Technician</p><p>Check-in using Open Sky, Amadeus and Gaetan. Boarding and emigration management.</p></div></div>
+        <div class="timeline-item" id="exp-emergia" role="listitem"><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-content"><span class="timeline-date">2020</span><h3>Emergia S.L. — Volotea Airlines</h3><p class="timeline-role">Customer Service Advisor</p><p>Inbound call handling for booking incidents. Email-based customer support.</p></div></div>
+        <div class="timeline-item" id="exp-vip" role="listitem"><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-content"><span class="timeline-date">2019</span><h3>VIP Limusinas</h3><p class="timeline-role">Private Chauffeur &amp; Tour Guide</p><p>VIP transfers between airport, port and train station in Barcelona.</p></div></div>
+        <div class="timeline-item" id="exp-rental" role="listitem"><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-content"><span class="timeline-date">2015 – 2019</span><h3>Rental Car</h3><p class="timeline-role">Commercial &amp; Sales Administrative Assistant</p><p>Vehicle fleet rental bookings and contracts, delivery and collection of vehicles.</p></div></div>
+        <div class="timeline-item" id="exp-menzies" role="listitem"><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-content"><span class="timeline-date">2007 – 2014</span><h3>Menzies Aviation</h3><p class="timeline-role">Ground Services Agent — EasyJet</p><p>Check-in on multiple systems. Customer service, boarding and emigration.</p></div></div>
+        <div class="timeline-item" id="exp-hotel" role="listitem"><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-content"><span class="timeline-date">2005 – 2007</span><h3>Hotel América</h3><p class="timeline-role">Head of Room Service</p><p>Service organisation, customer care and cash handling.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─── -->
+  <section class="section education-section" id="education" aria-labelledby="edu-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Academic background</p>
+        <h2 id="edu-title">Education</h2>
+      </div>
+      <div class="timeline" role="list">
+
+        <div class="timeline-item edu-featured" id="edu-master" role="listitem">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">
+              Jan 2026 – 2027
+              <span class="edu-badge-incurso">In progress</span>
+            </span>
+            <h3>Master's in Full Stack Web Development &amp; Artificial Intelligence</h3>
+            <p class="timeline-role">Institution: Desafío Latam · Mode: Online</p>
+            <p>Intensive programme covering Frontend (HTML, CSS, JavaScript, React), Backend (Node.js, databases), containerisation with Docker, and Generative AI applied to digital product development.</p>
+            <ul class="edu-modules" aria-label="Master's modules">
+              <li><i class="fa-brands fa-html5" aria-hidden="true"></i> Expert Frontend</li>
+              <li><i class="fa-solid fa-server" aria-hidden="true"></i> Expert Backend</li>
+              <li><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker Complete</li>
+              <li><i class="fa-solid fa-robot" aria-hidden="true"></i> Artificial Intelligence</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── LANGUAGES ─── -->
+  <section class="section languages-section" id="languages" aria-labelledby="lang-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Global communication</p>
+        <h2 id="lang-title">Languages</h2>
+      </div>
+      <div class="lang-grid">
+        <div class="lang-card" id="lcard-en"><div class="lang-flag" aria-hidden="true">🇬🇧</div><div class="lang-info"><span class="lang-name">English</span><span class="lang-level">Bilingual / Professional native</span></div><div class="lang-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="English level"><div class="lang-fill" style="--tw:100%"></div></div></div>
+        <div class="lang-card" id="lcard-ar"><div class="lang-flag" aria-hidden="true">🇩🇿</div><div class="lang-info"><span class="lang-name">Arabic</span><span class="lang-level">Native or bilingual</span></div><div class="lang-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Arabic level"><div class="lang-fill" style="--tw:100%"></div></div></div>
+        <div class="lang-card" id="lcard-es"><div class="lang-flag" aria-hidden="true">🇪🇸</div><div class="lang-info"><span class="lang-name">Spanish</span><span class="lang-level">Professional proficiency</span></div><div class="lang-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Spanish level"><div class="lang-fill" style="--tw:92%"></div></div></div>
+        <div class="lang-card" id="lcard-fr"><div class="lang-flag" aria-hidden="true">🇫🇷</div><div class="lang-info"><span class="lang-name">French</span><span class="lang-level">Professional proficiency</span></div><div class="lang-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="French level"><div class="lang-fill" style="--tw:90%"></div></div></div>
+        <div class="lang-card" id="lcard-ca"><div class="lang-flag" aria-hidden="true">🏴</div><div class="lang-info"><span class="lang-name">Catalan</span><span class="lang-level">Elementary level</span></div><div class="lang-bar" role="progressbar" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100" aria-label="Catalan level"><div class="lang-fill" style="--tw:35%"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Let's talk</p>
+        <h2 id="contact-title">Contact</h2>
+        <p class="contact-intro">I am available for new job opportunities in Spain and abroad.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <a class="contact-item" id="contact-phone-1" href="tel:00447575072644" aria-label="Call UK phone"><div class="contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div><div><span class="contact-label">Phone (UK)</span><span class="contact-value">+44 7575 072 644</span></div></a>
+          <a class="contact-item" id="contact-phone-2" href="tel:640938352" aria-label="Call Spain phone"><div class="contact-icon"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></div><div><span class="contact-label">Phone (Spain)</span><span class="contact-value">640 938 352</span></div></a>
+          <a class="contact-item" id="contact-email" href="mailto:mhammedibouzina72@gmail.com" aria-label="Send email"><div class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div><div><span class="contact-label">Email</span><span class="contact-value">mhammedibouzina72@gmail.com</span></div></a>
+          <a class="contact-item" id="contact-location" href="https://maps.google.com/?q=Barcelona,+Spain" target="_blank" rel="noopener noreferrer" aria-label="View on Google Maps"><div class="contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div><div><span class="contact-label">Location</span><span class="contact-value">Barcelona, Catalonia, Spain</span></div></a>
+        </div>
+        <div class="social-block">
+          <h3>Social Networks</h3>
+          <div class="social-links" role="list">
+            <a class="social-btn linkedin" id="social-linkedin" href="https://www.linkedin.com/in/hassen-mb35aa354" target="_blank" rel="noopener noreferrer" role="listitem"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span></a>
+            <a class="social-btn email" id="social-email" href="mailto:mhammedibouzina72@gmail.com" role="listitem"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Email</span></a>
+            <a class="social-btn phone" id="social-whatsapp" href="https://wa.me/447575072644" target="_blank" rel="noopener noreferrer" role="listitem"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a>
+          </div>
+          <div class="availability-badge" id="availability-badge">
+            <span class="pulse" aria-hidden="true"></span>
+            <span>Available for new opportunities</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Hassen M'hammedi Bouzina. All rights reserved.</p>
+      <p class="footer-sub">Made with <span aria-hidden="true">❤</span> in Barcelona</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
