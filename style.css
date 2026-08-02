@@ -132,6 +132,15 @@ img { display: block; max-width: 100%; }
 }
 .nav-cta:hover { background: var(--olive-dk) !important; transform: translateY(-1px); }
 
+.lang-switch {
+  display: flex; align-items: center; gap: 5px;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em;
+  color: var(--t-2); padding: 6px 12px;
+  border: 1px solid var(--bdr); border-radius: 20px;
+  transition: all 0.2s; white-space: nowrap;
+}
+.lang-switch:hover { color: var(--t-1); border-color: var(--olive); background: var(--olive-bg); }
+.lang-switch span { font-size: 1rem; line-height: 1; }
 .hamburger { display: none; flex-direction: column; gap: 5px; padding: 6px; }
 .hamburger span {
   display: block; width: 22px; height: 2px;
