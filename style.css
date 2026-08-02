@@ -208,13 +208,14 @@ img { display: block; max-width: 100%; }
   font-family: var(--fh);
   font-size: clamp(2.2rem, 4.5vw, 3.8rem);
   font-weight: 800; line-height: 1.05;
-  color: var(--t-1);
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.4);
 }
 .name-accent { color: var(--olive); }
 .hero-subtitle {
   margin-top: 0.75rem;
   font-size: 0.85rem; font-weight: 500;
-  color: var(--t-2); letter-spacing: 0.02em;
+  color: rgba(255,255,255,0.75); letter-spacing: 0.02em;
 }
 
 /* Stats bar (white bar at bottom of main card) */
